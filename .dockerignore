@@ -1,0 +1,25 @@
+# Dependencies & build artifacts (rebuilt in image)
+node_modules
+dist
+coverage
+.nyc_output
+
+# VCS & meta
+.git
+.gitignore
+
+# Env with secrets (compose still injects via env_file at runtime)
+.env
+.env.*
+!.env.example
+
+# Tests (not needed in build context)
+**/*.spec.ts
+**/test
+**/__mocks__
+
+# Docs & local tooling
+*.md
+.claude
+.vscode
+.idea
